@@ -72,13 +72,12 @@ supervised.</li>
 <h2>4. Who else handles your data</h2>
 <ul>
 <li><strong>AI model providers.</strong> To answer you, the assistant sends them the messages, or
-the parts of them, that it needs. Today these are Anthropic, which keeps them for up to 30 days
-(longer where its safety systems flag them, to resolve disputes, or where the law requires) and,
-under the account's settings, does not train its models on them; and models reached through
-OpenRouter, used only on routes that keep no data and do not collect it. Through OpenRouter, the
-assistant's main models run on Google Cloud Vertex AI and Amazon Bedrock; other calls, including
-those of the system that supervises it, may reach other providers, also only on routes that keep
-no data.</li>
+the parts of them, that it needs. Today these are Anthropic, which runs the assistant's main
+models, keeps the messages for up to 30 days (longer where its safety systems flag them, to resolve
+disputes, or where the law requires) and, under the account's terms and settings, does not train
+its models on them; and models reached through OpenRouter, used only on routes that keep no data
+and do not collect it. OpenRouter carries other calls, including those of the system that
+supervises the assistant, and the main models when Anthropic cannot be reached.</li>
 <li><strong>GitHub</strong>, which hosts the private repository where the assistant keeps some
 records it makes from your data.</li>
 <li><strong>Telegram.</strong> The assistant's answers, briefings and the messages it asks you to
