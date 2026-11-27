@@ -6,13 +6,12 @@
 :root {
   color-scheme: light dark;
   --ink: #16130f;
-  --ink-2: #655d50;
   --rule: #d3cbbb;
   --paper: #f4f0e6;
   --edge: clamp(1.25rem, 6vw, 5rem);
 }
 @media (prefers-color-scheme: dark) {
-  :root { --ink: #efe9da; --ink-2: #a69e8e; --rule: #3e3a33; --paper: #1b1a17; }
+  :root { --ink: #efe9da; --rule: #3e3a33; --paper: #1b1a17; }
 }
 
 body {
