@@ -1,17 +1,41 @@
+/* Tesseract Labs design note: ink on paper, Red Hat type, square corners, hairline rules.
+   The fonts are served from /fonts/ with their licence, OFL.txt; the marks are built, never drawn by hand. */
+@font-face { font-family: "Red Hat Display"; src: url("/fonts/RedHatDisplay.ttf"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "Red Hat Mono"; src: url("/fonts/RedHatMono.ttf"); font-weight: 300 700; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --ink: #16130f;
+  --rule: #d3cbbb;
+  --paper: #f4f0e6;
+  --edge: clamp(1.25rem, 6vw, 5rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #efe9da; --rule: #3e3a33; --paper: #1b1a17; }
+}
+
 body {
-  max-width: 42rem;
-  margin: 0 auto;
-  padding: 2rem 1.25rem;
-  font: 1.05rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
-  color: #1f2328;
-  background: #fff;
+  margin: 0;
+  font: 1.05rem/1.6 "Red Hat Display", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
 }
-h1 { font-size: 1.9rem; line-height: 1.25; }
-h2 { font-size: 1.25rem; margin-top: 2rem; }
-a { color: #0b57d0; }
-footer {
-  margin-top: 3rem;
-  padding-top: 1rem;
-  border-top: 1px solid #d0d7de;
-  font-size: 0.95rem;
-}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.masthead { padding: 0.75rem var(--edge); border-bottom: 1px solid var(--rule); }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; text-decoration: none; }
+.brand img { width: 24px; height: 24px; }
+
+main, footer { max-width: 42rem; margin: 0 var(--edge); }
+main { padding: 1.5rem 0 0; }
+h1 { font-size: 1.9rem; line-height: 1.2; font-weight: 700; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.2rem; line-height: 1.3; font-weight: 650; margin: 2.25rem 0 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--rule); }
+strong { font-weight: 650; }
+ul { padding-left: 1.25rem; }
+li { margin: 0.35rem 0; }
+
+.meta, footer { font-family: "Red Hat Mono", monospace; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+footer { margin-top: 3rem; padding: 1rem 0 2rem; border-top: 1px solid var(--ink); }
+footer a { color: var(--ink); }
